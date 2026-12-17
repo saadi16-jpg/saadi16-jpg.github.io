@@ -174,6 +174,19 @@
       color: var(--text);
       padding-top: 14px;
       border-top: 1px solid rgba(134, 239, 172, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      text-align: left;
+    }
+
+    .rail-line {
+      line-height: 1.45;
+    }
+
+    .rail-session {
+      margin-top: 2px;
+      margin-bottom: 2px;
     }
 
     /* Prominent Inline Highlights Inside Main Body Text */
@@ -674,7 +687,7 @@
 <body>
   <header id="home" class="welcome-hero">
     <span class="eyebrow">Personal Portfolio</span>
-    <h1>Welecome to Muhammad Saad Portfolio</h1>
+    <h1>Welecome to Muhammad Saad's Portfolio</h1>
     <p>
       Explore my academic journey in Artificial Intelligence, AI engineering skills,
       projects, resume, and career goals.
@@ -697,7 +710,10 @@
         <div class="rail-role">BS Artificial Intelligence &middot; AI Engineer</div>
       </div>
       <div class="rail-meta">
-        Undergraduate AI Student at <span class="main-stat">UET Lahore</span> (<span class="main-stat">Spring 2026</span>) building structured AI models and analytical foundations.
+        <div class="rail-line">Undergraduate AI Student at</div>
+        <div class="rail-line"><span class="main-stat">UET Lahore</span></div>
+        <div class="rail-line rail-session"><span class="main-stat">(Spring 2026)</span></div>
+        <div class="rail-line">building structured AI models and analytical foundations.</div>
       </div>
     </aside>
 
@@ -881,196 +897,4 @@
       <section id="goal" class="panel">
         <div class="panel-top">
           <h2 class="section-heading">Prominent Goal</h2>
-          <button type="button" class="close-btn" data-close>Close</button>
-        </div>
-        <div class="goal-card">
-          <p>
-            My primary goal is to grow into an <strong>AI Engineer</strong> capable of designing
-            practical, data-driven intelligent models and AI systems that solve real-world
-            problems cleanly and efficiently.
-          </p>
-        </div>
-        <ul class="goal-list">
-          <li>
-            Master end-to-end <span class="main-stat">Machine Learning</span> and AI model workflows in
-            <span class="main-stat">Python</span> backed by strong analytical and programming
-            fundamentals in <span class="main-stat">C++</span>, <span class="main-stat">C</span>, and
-            <span class="main-stat">Java</span>.
-          </li>
-          <li>
-            Build and publish open-source AI projects on <span class="main-stat">GitHub</span> that
-            demonstrate clean architecture, mathematical rigor, and reliability.
-          </li>
-          <li>
-            Bridge theoretical foundations from <span class="main-stat">Linear Algebra</span> and
-            <span class="main-stat">Calculus</span> into real predictive models and intelligent applications.
-          </li>
-        </ul>
-      </section>
-
-      <section id="contact" class="panel">
-        <div class="panel-top">
-          <h2 class="section-heading">Contact</h2>
-          <button type="button" class="close-btn" data-close>Close</button>
-        </div>
-        <div class="contact-list">
-          <div class="contact-row">
-            <span class="contact-label">Email:</span>
-            <a href="mailto:chmuhammadsaad1230@gmail.com">chmuhammadsaad1230@gmail.com</a>
-          </div>
-          <div class="contact-row">
-            <span class="contact-label">Phone:</span>
-            <a href="tel:+923478090246"><span class="main-stat">03478090246</span></a>
-          </div>
-          <div class="contact-row">
-            <span class="contact-label">GitHub:</span>
-            <a href="https://github.com/saadi16-jpg" target="_blank" rel="noopener noreferrer">
-              github.com/saadi16-jpg
-            </a>
-          </div>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:chmuhammadsaad1230@gmail.com" class="btn btn-primary">Send Email</a>
-          <button type="button" id="copyEmailBtn" class="btn">Copy Email</button>
-          <a href="tel:+923478090246" class="btn">Call 03478090246</a>
-          <a href="https://github.com/saadi16-jpg" target="_blank" rel="noopener noreferrer" class="btn">
-            GitHub Profile
-          </a>
-        </div>
-        <span id="copyStatus" class="copy-feedback" aria-live="polite"></span>
-      </section>
-
-      <section id="honourable-mentions" class="panel">
-        <div class="panel-top">
-          <h2 class="section-heading">Honourable Mentions</h2>
-          <button type="button" class="close-btn" data-close>Close</button>
-        </div>
-        <ul class="mentions-list">
-          <li class="mention-item">
-            <span class="mention-name">SAADI</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-          <li class="mention-item">
-            <span class="mention-name">leader g</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-          <li class="mention-item">
-            <span class="mention-name">butt g</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-          <li class="mention-item">
-            <span class="mention-name">mairi don</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-          <li class="mention-item">
-            <span class="mention-name">rana g</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-          <li class="mention-item">
-            <span class="mention-name">ex cr</span>
-            <span class="mention-tick" aria-label="Selected">&#10003;</span>
-          </li>
-        </ul>
-      </section>
-    </main>
-  </div>
-
-  <footer>
-    Muhammad Saad &middot; Lahore, Pakistan
-  </footer>
-
-  <script>
-    (function () {
-      const subcatButtons = document.querySelectorAll(".subcat-btn");
-      const panels = document.querySelectorAll(".detail-column .panel");
-      const closeButtons = document.querySelectorAll("[data-close]");
-      const copyBtn = document.getElementById("copyEmailBtn");
-      const statusEl = document.getElementById("copyStatus");
-      const printBtn = document.getElementById("printResumeBtn");
-      const email = "chmuhammadsaad1230@gmail.com";
-
-      function openSubcat(targetId) {
-        let openedPanel = null;
-        panels.forEach(function (panel) {
-          const isMatch = panel.id === targetId;
-          panel.classList.toggle("is-open", isMatch);
-          if (isMatch) {
-            openedPanel = panel;
-          }
-        });
-
-        subcatButtons.forEach(function (btn) {
-          btn.classList.toggle("is-active", btn.getAttribute("data-target") === targetId);
-        });
-
-        if (openedPanel) {
-          openedPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }
-      }
-
-      function closeAllSubcats() {
-        panels.forEach(function (panel) {
-          panel.classList.remove("is-open");
-        });
-        subcatButtons.forEach(function (btn) {
-          btn.classList.remove("is-active");
-        });
-      }
-
-      subcatButtons.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const targetId = btn.getAttribute("data-target");
-          const panel = document.getElementById(targetId);
-          if (panel && panel.classList.contains("is-open")) {
-            closeAllSubcats();
-          } else if (targetId) {
-            openSubcat(targetId);
-          }
-        });
-      });
-
-      closeButtons.forEach(function (btn) {
-        btn.addEventListener("click", closeAllSubcats);
-      });
-
-      function fallbackCopy(text) {
-        const area = document.createElement("textarea");
-        area.value = text;
-        area.setAttribute("readonly", "");
-        area.style.position = "fixed";
-        area.style.opacity = "0";
-        document.body.appendChild(area);
-        area.select();
-        let copied = false;
-        try {
-          copied = document.execCommand("copy");
-        } catch (err) {
-          copied = false;
-        }
-        document.body.removeChild(area);
-        return copied;
-      }
-
-      if (copyBtn && statusEl) {
-        copyBtn.addEventListener("click", function () {
-          if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
-            navigator.clipboard.writeText(email).then(function () {
-              statusEl.textContent = "Email copied.";
-            }).catch(function () {
-              statusEl.textContent = fallbackCopy(email) ? "Email copied." : email;
-            });
-          } else {
-            statusEl.textContent = fallbackCopy(email) ? "Email copied." : email;
-          }
-        });
-      }
-
-      if (printBtn) {
-        printBtn.addEventListener("click", function () {
-          window.print();
-        });
-      }
-    })();
-  </script>
-</body>
-</html>
+          <button type="button" class="close-
