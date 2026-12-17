@@ -6,17 +6,19 @@
   <title>Muhammad Saad | BS AI Student &amp; AI Engineer</title>
   <style>
     :root {
-      --jet-bg-top: #3a74ad;
-      --jet-bg: #2f6294;
-      --jet-surface: #26527d;
-      --jet-surface-soft: #2c5d8c;
-      --jet-border: #5a96cf;
-      --jet-hover: #366ca1;
-      --plain-white: #ffffff;
-      --mint-heading: #86efac;
-      --mint-prominent: #6ee7b7;
-      --mint-badge-bg: rgba(110, 231, 183, 0.16);
-      --mint-badge-border: rgba(110, 231, 183, 0.42);
+      --bg: #274f78;
+      --bg-top: #336291;
+      --surface: #224569;
+      --surface-soft: #29517a;
+      --text: #ffffff;
+      --muted: #dbeafe;
+      --border: #528bc4;
+      --jet-blue: #1e4b7a;
+      --jet-blue-light: #3572b0;
+      --jet-blue-soft: #2b5682;
+      --mint-light: #86efac;
+      --mint-soft: rgba(110, 231, 183, 0.14);
+      --mint-accent: #6ee7b7;
     }
 
     * {
@@ -31,8 +33,8 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: linear-gradient(180deg, var(--jet-bg-top) 0%, var(--jet-bg) 340px, #27537e 100%);
-      color: var(--plain-white);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 320px, #214366 100%);
+      color: var(--text);
       line-height: 1.65;
     }
 
@@ -41,13 +43,13 @@
       text-decoration: none;
     }
 
-    /* Top Welcome Hero + Horizontal Sub-Categories */
+    /* Top Welcome Hero + Horizontal Sub-Categories (Light Jet Blue + Mint) */
     .welcome-hero {
-      background: linear-gradient(135deg, #2b5d8f 0%, #3772ab 55%, #3f7db8 100%);
-      color: var(--plain-white);
+      background: linear-gradient(135deg, #2b5d8f 0%, #366fa8 55%, #3d7cb8 100%);
+      color: var(--text);
       text-align: center;
       padding: 58px 20px 52px;
-      border-bottom: 1px solid var(--jet-border);
+      border-bottom: 1px solid var(--border);
     }
 
     .welcome-hero .eyebrow {
@@ -56,9 +58,9 @@
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      background: var(--mint-badge-bg);
-      border: 1px solid var(--mint-badge-border);
-      color: var(--mint-prominent);
+      background: var(--mint-soft);
+      border: 1px solid rgba(110, 231, 183, 0.42);
+      color: var(--mint-accent);
       padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 14px;
@@ -68,7 +70,7 @@
       font-size: clamp(2rem, 4.4vw, 3rem);
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       margin-bottom: 10px;
     }
 
@@ -76,7 +78,7 @@
       max-width: 640px;
       margin: 0 auto 22px;
       font-size: 1.02rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .subcat-bar {
@@ -96,32 +98,32 @@
       border-radius: 8px;
       font-size: 0.9rem;
       font-weight: 600;
-      border: 1px solid var(--jet-border);
-      background: var(--jet-surface);
-      color: var(--plain-white);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
       cursor: pointer;
       transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
     .subcat-btn:hover {
-      background: var(--jet-hover);
-      border-color: var(--mint-prominent);
-      color: var(--mint-heading);
+      background: var(--surface-soft);
+      border-color: var(--mint-accent);
+      color: var(--mint-light);
     }
 
     .subcat-btn.is-active {
-      background: var(--mint-badge-bg);
-      color: var(--mint-prominent);
-      border-color: var(--mint-prominent);
+      background: var(--mint-soft);
+      color: var(--mint-accent);
+      border-color: var(--mint-accent);
     }
 
-    /* Main Split Layout: Vertical Identity Rail Only + Click-Revealed Sub-Category Panel */
+    /* Main Split Layout: Prominent Always-Visible Profile Rail + Click-Revealed Panel */
     .page-shell {
       max-width: 1060px;
       margin: 0 auto;
       padding: 34px 20px 60px;
       display: grid;
-      grid-template-columns: 250px minmax(0, 1fr);
+      grid-template-columns: 280px minmax(0, 1fr);
       gap: 28px;
       align-items: start;
     }
@@ -129,47 +131,60 @@
     .vertical-rail {
       position: sticky;
       top: 22px;
-      background: var(--jet-surface);
-      border: 1px solid var(--jet-border);
-      border-radius: 14px;
-      padding: 22px 18px;
-      box-shadow: 0 8px 20px rgba(15, 38, 62, 0.22);
+      background: linear-gradient(160deg, #295480 0%, #1e4063 100%);
+      border: 2px solid var(--mint-accent);
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 12px 26px rgba(10, 25, 42, 0.35);
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
     }
 
     .rail-header {
-      border-left: 4px solid var(--mint-prominent);
-      padding: 10px 10px 10px 12px;
-      background: var(--jet-surface-soft);
-      border-top: 1px solid var(--jet-border);
-      border-right: 1px solid var(--jet-border);
-      border-bottom: 1px solid var(--jet-border);
-      border-radius: 0 10px 10px 0;
+      border-left: 5px solid var(--mint-accent);
+      padding: 12px 12px 12px 14px;
+      background: rgba(110, 231, 183, 0.12);
+      border-top: 1px solid rgba(110, 231, 183, 0.45);
+      border-right: 1px solid rgba(110, 231, 183, 0.45);
+      border-bottom: 1px solid rgba(110, 231, 183, 0.45);
+      border-radius: 0 12px 12px 0;
     }
 
     .rail-name {
-      font-size: 1.42rem;
+      font-size: 1.72rem;
       font-weight: 800;
-      letter-spacing: -0.015em;
-      color: var(--mint-prominent);
-      line-height: 1.2;
-      margin-bottom: 5px;
+      letter-spacing: -0.02em;
+      color: var(--mint-accent);
+      line-height: 1.15;
+      margin-bottom: 6px;
     }
 
     .rail-role {
-      font-size: 0.88rem;
+      font-size: 1.04rem;
       font-weight: 700;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       line-height: 1.35;
     }
 
     .rail-meta {
-      font-size: 0.88rem;
-      color: var(--plain-white);
-      padding-top: 12px;
-      border-top: 1px solid var(--jet-border);
+      font-size: 1.02rem;
+      font-weight: 500;
+      color: var(--text);
+      padding-top: 14px;
+      border-top: 1px solid rgba(134, 239, 172, 0.35);
+    }
+
+    /* Prominent Inline Highlights Inside Main Body Text */
+    .main-stat {
+      display: inline-block;
+      font-size: 1.06em;
+      font-weight: 800;
+      color: var(--mint-accent);
+      background: var(--mint-soft);
+      border: 1px solid rgba(110, 231, 183, 0.45);
+      padding: 0 7px;
+      border-radius: 6px;
     }
 
     /* Right Column: Only Shown When a Sub-Category Is Clicked */
@@ -179,11 +194,11 @@
 
     .panel {
       display: none;
-      background: var(--jet-surface);
-      border: 1px solid var(--jet-border);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 14px;
       padding: 26px;
-      box-shadow: 0 8px 20px rgba(15, 38, 62, 0.22);
+      box-shadow: 0 8px 20px rgba(15, 38, 62, 0.25);
     }
 
     .panel.is-open {
@@ -197,15 +212,15 @@
       gap: 12px;
       margin-bottom: 16px;
       padding-bottom: 12px;
-      border-bottom: 1px solid var(--jet-border);
+      border-bottom: 1px solid var(--border);
     }
 
     .section-heading {
       font-size: 1.34rem;
       font-weight: 700;
-      color: var(--mint-heading);
-      background: var(--jet-surface-soft);
-      border-left: 4px solid var(--mint-prominent);
+      color: var(--mint-light);
+      background: var(--surface-soft);
+      border-left: 4px solid var(--mint-accent);
       padding: 5px 14px;
       border-radius: 0 8px 8px 0;
     }
@@ -213,28 +228,28 @@
     .close-btn {
       padding: 6px 12px;
       border-radius: 7px;
-      border: 1px solid var(--jet-border);
-      background: var(--jet-surface-soft);
-      color: var(--mint-heading);
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--mint-light);
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
 
     .close-btn:hover {
-      background: var(--jet-hover);
-      border-color: var(--mint-prominent);
+      background: var(--jet-blue-soft);
+      border-color: var(--mint-accent);
     }
 
     .sub-heading {
       font-size: 1.05rem;
       font-weight: 700;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       margin: 18px 0 10px;
     }
 
     .about-text {
-      color: var(--plain-white);
+      color: var(--text);
       font-size: 0.96rem;
       margin-bottom: 14px;
     }
@@ -246,9 +261,9 @@
     .prominent-name {
       font-size: 1.15rem;
       font-weight: 800;
-      color: var(--mint-prominent);
-      background: var(--mint-badge-bg);
-      border: 1px solid var(--mint-badge-border);
+      color: var(--mint-accent);
+      background: var(--mint-soft);
+      border: 1px solid rgba(110, 231, 183, 0.45);
       padding: 1px 7px;
       border-radius: 6px;
     }
@@ -257,8 +272,8 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 12px 14px;
     }
@@ -272,13 +287,13 @@
 
     .uni-strip strong {
       display: block;
-      font-size: 0.96rem;
-      color: var(--mint-heading);
+      font-size: 0.98rem;
+      color: var(--mint-light);
     }
 
     .uni-strip span {
       font-size: 0.88rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     /* Projects */
@@ -289,8 +304,8 @@
     }
 
     .project-card {
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 18px;
       display: flex;
@@ -309,7 +324,7 @@
     .project-card h3 {
       font-size: 1.06rem;
       font-weight: 700;
-      color: var(--mint-heading);
+      color: var(--mint-light);
     }
 
     .badge-status {
@@ -318,14 +333,14 @@
       padding: 2px 8px;
       border-radius: 999px;
       white-space: nowrap;
-      color: var(--mint-prominent);
-      background: var(--mint-badge-bg);
-      border: 1px solid var(--mint-badge-border);
+      color: var(--mint-accent);
+      background: var(--mint-soft);
+      border: 1px solid rgba(110, 231, 183, 0.45);
     }
 
     .project-card p {
       font-size: 0.92rem;
-      color: var(--plain-white);
+      color: var(--text);
       margin-bottom: 12px;
     }
 
@@ -339,9 +354,9 @@
     .tag {
       font-size: 0.76rem;
       font-weight: 600;
-      background: var(--jet-surface);
-      border: 1px solid var(--jet-border);
-      color: var(--mint-heading);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--mint-light);
       padding: 2px 8px;
       border-radius: 6px;
     }
@@ -349,7 +364,7 @@
     .project-link {
       font-size: 0.9rem;
       font-weight: 700;
-      color: var(--mint-prominent);
+      color: var(--mint-accent);
     }
 
     .project-link:hover {
@@ -365,8 +380,8 @@
     }
 
     .resume-box {
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 15px 16px;
     }
@@ -374,20 +389,20 @@
     .resume-box h3 {
       font-size: 1rem;
       font-weight: 700;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       margin-bottom: 4px;
     }
 
     .resume-meta {
-      font-size: 0.85rem;
+      font-size: 0.88rem;
       font-weight: 700;
-      color: var(--mint-prominent);
+      color: var(--mint-accent);
       margin-bottom: 6px;
     }
 
     .resume-box p {
       font-size: 0.92rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .skills-grid {
@@ -397,9 +412,9 @@
     }
 
     .skill-pill {
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
-      color: var(--plain-white);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
       font-weight: 600;
       padding: 6px 12px;
       border-radius: 8px;
@@ -407,9 +422,9 @@
     }
 
     .skill-pill.highlight {
-      background: var(--mint-badge-bg);
-      border-color: var(--mint-badge-border);
-      color: var(--mint-prominent);
+      background: var(--mint-soft);
+      border-color: rgba(110, 231, 183, 0.45);
+      color: var(--mint-accent);
       font-weight: 700;
     }
 
@@ -422,34 +437,34 @@
       border-radius: 8px;
       font-size: 0.9rem;
       font-weight: 600;
-      border: 1px solid var(--jet-border);
-      background: var(--jet-surface-soft);
-      color: var(--plain-white);
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
       cursor: pointer;
     }
 
     .btn:hover {
-      background: var(--jet-hover);
-      border-color: var(--mint-prominent);
+      background: var(--jet-blue-soft);
+      border-color: var(--mint-accent);
     }
 
     .btn-primary {
-      background: var(--mint-badge-bg);
-      border-color: var(--mint-badge-border);
-      color: var(--mint-prominent);
+      background: var(--mint-soft);
+      border-color: rgba(110, 231, 183, 0.45);
+      color: var(--mint-accent);
       font-weight: 700;
     }
 
     .btn-primary:hover {
-      background: rgba(110, 231, 183, 0.25);
-      border-color: var(--mint-prominent);
+      background: rgba(110, 231, 183, 0.24);
+      border-color: var(--mint-accent);
     }
 
     /* Prominent Goal */
     .goal-card {
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
-      border-left: 4px solid var(--mint-prominent);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--mint-accent);
       border-radius: 10px;
       padding: 18px 20px;
       margin-bottom: 14px;
@@ -457,11 +472,11 @@
 
     .goal-card p {
       font-size: 0.96rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .goal-card strong {
-      color: var(--mint-prominent);
+      color: var(--mint-accent);
     }
 
     .goal-list {
@@ -475,7 +490,7 @@
       position: relative;
       padding-left: 18px;
       font-size: 0.94rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .goal-list li::before {
@@ -486,7 +501,7 @@
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background: var(--mint-prominent);
+      background: var(--mint-accent);
     }
 
     /* Contact */
@@ -503,22 +518,22 @@
       align-items: center;
       gap: 8px;
       font-size: 0.95rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .contact-row a {
       overflow-wrap: anywhere;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     .contact-row a:hover {
-      color: var(--mint-heading);
+      color: var(--mint-light);
       text-decoration: underline;
     }
 
     .contact-label {
       font-weight: 700;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       min-width: 72px;
     }
 
@@ -533,7 +548,7 @@
       display: block;
       font-size: 0.85rem;
       font-weight: 700;
-      color: var(--mint-prominent);
+      color: var(--mint-accent);
       margin-top: 10px;
     }
 
@@ -550,8 +565,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      background: var(--jet-surface-soft);
-      border: 1px solid var(--jet-border);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 12px 15px;
     }
@@ -561,13 +576,13 @@
       font-size: 1rem;
       font-weight: 800;
       letter-spacing: 0.06em;
-      color: var(--mint-prominent);
+      color: var(--mint-accent);
     }
 
     .mention-tick {
       font-size: 0.95rem;
       font-weight: 800;
-      color: var(--mint-heading);
+      color: var(--mint-light);
       line-height: 1;
     }
 
@@ -575,7 +590,7 @@
       text-align: center;
       padding: 20px;
       font-size: 0.85rem;
-      color: var(--plain-white);
+      color: var(--text);
     }
 
     @media (max-width: 860px) {
@@ -606,8 +621,8 @@
       }
 
       body {
-        background: var(--jet-bg);
-        color: var(--plain-white);
+        background: var(--bg);
+        color: var(--text);
       }
 
       .page-shell {
@@ -618,7 +633,7 @@
       .panel.is-open {
         display: block;
         box-shadow: none;
-        border: 1px solid var(--jet-border);
+        border: 1px solid var(--border);
       }
     }
   </style>
@@ -648,8 +663,7 @@
         <div class="rail-role">BS Artificial Intelligence &middot; AI Engineer</div>
       </div>
       <div class="rail-meta">
-        Undergraduate AI Student at UET Lahore (Spring 2026) building structured AI models and
-        analytical foundations.
+        Undergraduate AI Student at <span class="main-stat">UET Lahore</span> (<span class="main-stat">Spring 2026</span>) building structured AI models and analytical foundations.
       </div>
     </aside>
 
@@ -662,14 +676,16 @@
         <p class="about-text">
           I am <strong class="prominent-name">Muhammad Saad</strong>, an undergraduate student
           pursuing a Bachelor of Science in Artificial Intelligence at the University of
-          Engineering and Technology (UET) Lahore. With a strong academic foundation from FSc
-          Pre-Medical (1066/1200 marks), I transitioned into AI and computing to build reliable
-          and intelligent systems.
+          Engineering and Technology (<span class="main-stat">UET Lahore</span>). With a strong
+          academic foundation from FSc Pre-Medical (<span class="main-stat">1066/1200 marks</span>),
+          I transitioned into AI and computing to build reliable and intelligent systems.
         </p>
         <p class="about-text">
           My current focus is object-oriented programming, clean algorithmic logic, and core
-          mathematics including Linear Algebra and Multivariable Calculus as I advance into
-          Machine Learning and Python-based AI engineering.
+          mathematics including <span class="main-stat">Linear Algebra</span> and
+          <span class="main-stat">Multivariable Calculus</span> as I advance into
+          <span class="main-stat">Machine Learning</span> and <span class="main-stat">Python</span>-based
+          AI engineering.
         </p>
         <div class="uni-strip">
           <img
@@ -698,8 +714,8 @@
                 <span class="badge-status status-done">Completed</span>
               </div>
               <p>
-                C++ console auction simulator built with OOP principles to manage player rosters,
-                base prices, team budgets, and live bid validation.
+                C++ console auction simulator built with <span class="main-stat">OOP</span> principles
+                to manage player rosters, base prices, team budgets, and live bid validation.
               </p>
               <div class="tags">
                 <span class="tag">C++</span>
@@ -725,7 +741,7 @@
               </div>
               <p>
                 Personal income and expense tracker written in C++ with categorized entries,
-                persistent file storage, and net balance calculations.
+                <span class="main-stat">persistent file storage</span>, and net balance calculations.
               </p>
               <div class="tags">
                 <span class="tag">C++</span>
@@ -756,17 +772,18 @@
             <h3>B.Sc. in Artificial Intelligence</h3>
             <div class="resume-meta">UET Lahore &middot; Spring 2026 &ndash; Present</div>
             <p>
-              Studying Object-Oriented Programming, C/C++, Linear Algebra, Multivariable Calculus,
-              and core AI and computing principles.
+              Studying <span class="main-stat">Object-Oriented Programming</span>,
+              <span class="main-stat">C/C++</span>, <span class="main-stat">Linear Algebra</span>,
+              and <span class="main-stat">Multivariable Calculus</span> alongside core AI principles.
             </p>
           </div>
 
           <div class="resume-box">
             <h3>FSc Pre-Medical</h3>
-            <div class="resume-meta">1066 / 1200 Marks</div>
+            <div class="resume-meta"><span class="main-stat">1066 / 1200 Marks</span></div>
             <p>
-              Completed intermediate studies with strong analytical discipline before entering
-              Artificial Intelligence.
+              Completed intermediate studies with <span class="main-stat">1066 / 1200 marks</span>
+              before transitioning into Artificial Intelligence.
             </p>
           </div>
         </div>
@@ -808,16 +825,18 @@
         </div>
         <ul class="goal-list">
           <li>
-            Master end-to-end Machine Learning and AI model workflows in Python backed by strong
-            analytical and programming fundamentals in C++, C, and Java.
+            Master end-to-end <span class="main-stat">Machine Learning</span> and AI model workflows in
+            <span class="main-stat">Python</span> backed by strong analytical and programming
+            fundamentals in <span class="main-stat">C++</span>, <span class="main-stat">C</span>, and
+            <span class="main-stat">Java</span>.
           </li>
           <li>
-            Build and publish open-source AI projects on GitHub that demonstrate clean
-            architecture, mathematical rigor, and reliability.
+            Build and publish open-source AI projects on <span class="main-stat">GitHub</span> that
+            demonstrate clean architecture, mathematical rigor, and reliability.
           </li>
           <li>
-            Bridge theoretical foundations from Linear Algebra and Calculus into real predictive
-            models and intelligent applications.
+            Bridge theoretical foundations from <span class="main-stat">Linear Algebra</span> and
+            <span class="main-stat">Calculus</span> into real predictive models and intelligent applications.
           </li>
         </ul>
       </section>
@@ -834,7 +853,7 @@
           </div>
           <div class="contact-row">
             <span class="contact-label">Phone:</span>
-            <a href="tel:+923478090246">03478090246</a>
+            <a href="tel:+923478090246"><span class="main-stat">03478090246</span></a>
           </div>
           <div class="contact-row">
             <span class="contact-label">GitHub:</span>
