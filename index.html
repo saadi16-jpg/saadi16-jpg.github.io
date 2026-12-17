@@ -86,7 +86,7 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 10px;
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
     }
 
@@ -266,6 +266,37 @@
       border: 1px solid rgba(110, 231, 183, 0.45);
       padding: 1px 7px;
       border-radius: 6px;
+    }
+
+    /* Personal Details Grid */
+    .personal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .personal-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .personal-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--mint-light);
+    }
+
+    .personal-value {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--mint-accent);
     }
 
     .uni-strip {
@@ -606,6 +637,7 @@
     @media (max-width: 620px) {
       .projects-grid,
       .resume-grid,
+      .personal-grid,
       .mentions-list {
         grid-template-columns: 1fr;
       }
@@ -647,6 +679,7 @@
       projects, resume, and career goals.
     </p>
     <nav class="subcat-bar" aria-label="Sub-Categories">
+      <button type="button" class="subcat-btn" data-target="personal-details">Personal Details</button>
       <button type="button" class="subcat-btn" data-target="about">Want to know me</button>
       <button type="button" class="subcat-btn" data-target="projects">Projects</button>
       <button type="button" class="subcat-btn" data-target="resume">Resume</button>
@@ -668,6 +701,39 @@
     </aside>
 
     <main id="subcat-details" class="detail-column" aria-live="polite">
+      <section id="personal-details" class="panel">
+        <div class="panel-top">
+          <h2 class="section-heading">Personal Details</h2>
+          <button type="button" class="close-btn" data-close>Close</button>
+        </div>
+        <div class="personal-grid">
+          <div class="personal-card">
+            <span class="personal-label">Name</span>
+            <span class="personal-value">M.SAAD</span>
+          </div>
+          <div class="personal-card">
+            <span class="personal-label">Father Name</span>
+            <span class="personal-value">M.RAFI</span>
+          </div>
+          <div class="personal-card">
+            <span class="personal-label">Age</span>
+            <span class="personal-value">19 YEARS</span>
+          </div>
+          <div class="personal-card">
+            <span class="personal-label">Origin</span>
+            <span class="personal-value">KASHMIR</span>
+          </div>
+          <div class="personal-card">
+            <span class="personal-label">City</span>
+            <span class="personal-value">BHIMBER AJK</span>
+          </div>
+          <div class="personal-card">
+            <span class="personal-label">Reg No</span>
+            <span class="personal-value">2026SAI-114</span>
+          </div>
+        </div>
+      </section>
+
       <section id="about" class="panel">
         <div class="panel-top">
           <h2 class="section-heading">Want to know me</h2>
@@ -1007,3 +1073,4 @@
   </script>
 </body>
 </html>
+```[cite: 7, 9]
